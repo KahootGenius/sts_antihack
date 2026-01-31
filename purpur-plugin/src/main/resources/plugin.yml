@@ -1,0 +1,11 @@
+name: AntiHackListener
+main: your.plugin.AntiHackListener
+version: 1.0.0
+api-version: '1.20'
+description: Simple listener for sts_antihack:report channel
+authors:
+  - you
+permissions:
+  antihack.notify:
+    description: Receive AntiHack notifications
+    default: op
